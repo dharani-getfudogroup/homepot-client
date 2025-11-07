@@ -51,6 +51,8 @@ const sparkData = {
 
 export default function SiteDeviceScreen() {
   const { deviceId: id } = useParams();
+  console.log(deviceId);
+  
 
   const WindowsIcon = () => (
     <img

@@ -80,6 +80,7 @@ export default function SiteScreen() {
     const matchSearch =
       site.name.toLowerCase().includes(searchTerm.toLowerCase()) || site.id.includes(searchTerm);
     const matchLocation = locationFilter ? site.location === locationFilter : true;
+    console.log("matchLocation :", matchLocation);
     return matchSearch && matchLocation;
   });
 
